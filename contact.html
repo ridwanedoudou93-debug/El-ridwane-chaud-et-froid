@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCF - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imagercf/logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">RCF</a>
+            
+            <!-- Language Switcher -->
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="ar">AR</button>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" data-translate="home">Home</a></li>
+                <li><a href="about.html" data-translate="about">About Us</a></li>
+                <li><a href="products.html" data-translate="products">Products</a></li>
+                <li><a href="contact.html" class="active" data-translate="contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <h2 class="title" data-translate="contactTitle">Contact Us</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-translate="getInTouch">Get In Touch</h3>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Sntp El hamiz </h4>
+                            <p data-translate="locationValue">Algiers, Algeria</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-translate="phone">Phone</h4>
+                            <p>+213 562 547 927</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-translate="email">Email</h4>
+                            <p>ridwanedoudou@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 data-translate="sendMessage">Send Us a Message</h3>
+                    <form id="contactForm" name="contact-form">
+                        <input type="text" name="name" data-translate="yourName" placeholder="Your Name" required>
+                        <input type="email" name="email" data-translate="yourEmail" placeholder="Your Email" required>
+                        <input type="text" name="subject" data-translate="subject" placeholder="Subject" required>
+                        <textarea name="message" data-translate="yourMessage" placeholder="Your Message" rows="5" required></textarea>
+                        
+                        <!-- Feedback Rating -->
+                        <div class="feedback-rating">
+                            <label data-translate="rateExperience">Rate Your Experience:</label>
+                            <div class="rating-stars">
+                                <input type="radio" name="rating" value="5" id="star5" required>
+                                <label for="star5" data-translate="excellent" title="Excellent">★</label>
+                                
+                                <input type="radio" name="rating" value="4" id="star4">
+                                <label for="star4" data-translate="veryGood" title="Very Good">★</label>
+                                
+                                <input type="radio" name="rating" value="3" id="star3">
+                                <label for="star3" data-translate="good" title="Good">★</label>
+                                
+                                <input type="radio" name="rating" value="2" id="star2">
+                                <label for="star2" data-translate="fair" title="Fair">★</label>
+                                
+                                <input type="radio" name="rating" value="1" id="star1">
+                                <label for="star1" data-translate="poor" title="Poor">★</label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn" data-translate="sendBtn">Send Message</button>
+                    </form>
+                    <div id="feedback-message" class="feedback-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Contact Cards -->
+    <section class="cards contact" id="contact">
+        <h2 class="title" data-translate="letsConnect">Let's Connect</h2>
+        <div class="content">
+            
+            <!-- WhatsApp Card -->
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="info">
+                    <h3 data-translate="whatsapp">WhatsApp</h3>
+                    <a href="https://wa.me/213XXXXXXXXX" target="_blank" class="copy-btn" data-translate="messageWhatsapp">
+                        Message us on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Facebook Card -->
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+                <div class="info">
+                    <h3 data-translate="facebook">Facebook</h3>
+                    <a href="https://www.facebook.com/share/172vWhHasn/" target="_blank" class="copy-btn" data-translate="visitFacebook">
+                        Visit our Facebook page
+                    </a>
+                </div>
+            </div>
+
+            <!-- TikTok Card -->
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-brands fa-tiktok"></i>
+                </div>
+                <div class="info">
+                    <h3 data-translate="tiktok">TikTok</h3>
+                    <a href="https://www.tiktok.com/@rcf.froid?_r=1&_t=ZS-93wFzdlnL60" target="_blank" class="copy-btn" data-translate="followTiktok">
+                        Follow us on TikTok
+                    </a>
+                </div>
+            </div>
+
+            <!-- Instagram Card -->
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div class="info">
+                    <h3 data-translate="instagram">Instagram</h3>
+                    <a href="hthkjgf" target="_blank" class="copy-btn" data-translate="followInstagram">
+                        Follow us on Instagram
+                    </a>
+                </div>
+            </div>
+
+            <!-- Phone Card -->
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="info">
+                    <h3 data-translate="callUs">Call Us</h3>
+                    <a href="tel:+2135 625 479 27" class="copy-btn">
+                        +213 562 547 927
+                    </a>
+                </div>
+            </div>
+
+            <!-- Email Card -->
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div class="info">
+                    <h3 data-translate="emailUs">Email</h3>
+                    <a href="mailto:ridwanedoudou93@gmail.com?subject=Inquiry&body=Hello RCF," class="copy-btn" data-translate="sendEmail">
+                        Send us an email
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p data-translate="footerText">&copy; 2026 RCF. All rights reserved.</p>
+    </footer>
+
+    <!-- Google Sheets Script -->
+    <script>
+    const form = document.forms['contact-form'];
+    const feedbackMessage = document.getElementById('feedback-message');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        feedbackMessage.innerHTML = "Sending...";
+        feedbackMessage.className = "feedback-message loading";
+        feedbackMessage.style.display = "block";
+
+        const formData = Object.fromEntries(new FormData(form).entries());
+
+        google.script.run
+            .withSuccessHandler(function() {
+                feedbackMessage.innerHTML = "Message sent successfully! We'll get back to you soon.";
+                feedbackMessage.className = "feedback-message success";
+                form.reset();
+
+                setTimeout(() => {
+                    feedbackMessage.style.display = "none";
+                }, 5000);
+            })
+            .withFailureHandler(function() {
+                feedbackMessage.innerHTML = "Oops! Something went wrong. Please try again.";
+                feedbackMessage.className = "feedback-message error";
+            })
+            .saveData(formData);
+    });
+    </script>
+    
+    <script src="translations.js"></script>
+</body>
+</html>

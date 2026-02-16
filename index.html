@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCF - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="imagercf/logo.jpg" type="image/jpeg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">RCF</a>
+            
+            <!-- Language Switcher -->
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="ar">AR</button>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active" data-translate="home">Home</a></li>
+                <li><a href="about.html" data-translate="about">About Us</a></li>
+                <li><a href="products.html" data-translate="products">Products</a></li>
+                <li><a href="contact.html" data-translate="contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="herosection">
+        <div>
+            <div class="main-btn-secondary" data-translate="since1998">Since 1998</div>
+            <h1 class="hero-title" data-translate="heroTitle">Leading Supplier of Heating & Cooling Spare Parts</h1>
+            <h2 class="subhero-title" data-translate="subheroTitle">Our Experience… Your Solution</h2>
+            
+            <!-- Enhanced Company Description Container -->
+            <div class="company-description-container">
+                <div class="description-badge">
+                    <i class="fas fa-building"></i>
+                    <span>RCF</span>
+                </div>
+                <p class="company-describtion" data-translate="companyDescription">
+                    Is a commercial company specialized in the distribution of spare parts for household appliances,
+                    as well as heating and cooling equipment. Founded in Algeria, the company is backed by over
+                    25 years of experience in the field and distributes its products exclusively across the national market.
+                </p>
+                <div class="description-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div>
+                            <strong>25+</strong>
+                            <span>Years</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <div>
+                            <strong>National</strong>
+                            <span>Coverage</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-tools"></i>
+                        <div>
+                            <strong>Quality</strong>
+                            <span>Parts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="hero-buttons">
+                <a href="products.html" class="btn" data-translate="browseProducts">Browse Products</a>
+                <a href="contact.html" class="btn-secondary" data-translate="contactUs">Contact Us</a>
+                <a href="about.html" class="btn-3" data-translate="aboutUsBtn">About Us</a>
+            </div>
+            
+            <!-- Image -->
+            <img src="imagercf/rcfimage.jpg" alt="RCF Company" class="hero-img">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p data-translate="footerText">&copy; 2026 RCF. All rights reserved.</p>
+    </footer>
+
+    <script src="translations.js"></script>
+</body>
+</html>

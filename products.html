@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCF - Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imagercf/logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">RCF</a>
+            
+            <!-- Language Switcher -->
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="ar">AR</button>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" data-translate="home">Home</a></li>
+                <li><a href="about.html" data-translate="about">About Us</a></li>
+                <li><a href="products.html" class="active" data-translate="products">Products</a></li>
+                <li><a href="contact.html" data-translate="contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <section class="products-section">
+    <div class="container">
+        <h2 class="title" data-translate="ourProducts">Our Products</h2>
+        
+        <div class="products-grid">
+            <!-- Product 1 - Make it clickable -->
+            <a href="heating-products.html" class="product-card-link">
+                <div class="product-card">
+                    <img src="imagercf/heating.webp" alt="heating Parts">
+                    <h3 data-translate="heatingParts">Heating Parts</h3>
+                    <p data-translate="heatingPartsDesc">Quality heating spare parts for all brands</p>
+                </div>
+            </a>
+
+            <!-- Product 2 -->
+            <a href="cooling-parts.html" class="product-card-link">
+                <div class="product-card">
+                    <img src="imagercf/coolingparts.webp" alt="Cooling Parts">
+                    <h3 data-translate="coolingParts">Cooling Parts</h3>
+                    <p data-translate="coolingPartsDesc">Reliable cooling system components</p>
+                </div>
+            </a>
+
+            <!-- Product 3 -->
+            <a href="hvac-accessories.html" class="product-card-link">
+                <div class="product-card">
+                    <img src="imagercf/hvacpart.webp" alt="HVAC Accessories">
+                    <h3 data-translate="hvacAccessories">HVAC Accessories</h3>
+                    <p data-translate="hvacAccessoriesDesc">Complete range of HVAC accessories</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer>
+        <p data-translate="footerText">&copy; 2026 RCF. All rights reserved.</p>
+    </footer>
+
+    <script src="translations.js"></script>
+</body>
+</html>
